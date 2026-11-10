@@ -4,13 +4,13 @@ import com.learning.accessmodifiers.SecondChild;
 
 //access modifiers
 public class Parent  {
-   protected String name;
+   public String name;
 
-   protected String returnName() {
+   public String returnName() {
         return name;
     }
 
-   protected void setName(String name) {
+   public void setName(String name) {
         this.name = name;
     }
 
