@@ -5,6 +5,7 @@ public interface DeviceControl {
     //Interface constant
     int MAX_DEVICE_NAME_LENGTH = 30;
 
+    //100 percent abstraction acheived throguh interface
     //Abstract mathods
     void turnOn();
 

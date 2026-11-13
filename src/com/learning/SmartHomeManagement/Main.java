@@ -43,7 +43,7 @@ public class Main {
 
         System.out.println(
                 "Double Power Consumption: "
-                        + bulb.getDoublePower() + " Watts"
+                        + bulb.getPowerConsumption() *2  + " Watts"
         );
 
         // Step 7: Test interface static method
