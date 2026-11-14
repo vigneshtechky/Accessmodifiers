@@ -15,7 +15,7 @@ public class LamdaExpressionDemo {
 
         System.out.println("length of the String: " + fI.apply("ASHOK"));
 
-
+// predicate is used to check the condition and returns Boolean
         Predicate<String> checkkumar = (name) -> {
             return name.contains("kumar");
         };
