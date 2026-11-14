@@ -2,6 +2,6 @@ package com.learning.functionalprogramming;
 
 @FunctionalInterface
 public interface Door {
-    void doorColour(String colour);
+    String doorColour(String colour);
 
 }
