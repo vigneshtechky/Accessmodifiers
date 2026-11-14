@@ -1,5 +1,7 @@
 package com.learning.functionalprogramming;
 
+// boiler plate code(writing multiple lines of code)
+
 public class FunctionalInterfaceDemo {
     public static void main(String[] args) {
         ThumsupBottle i = new ThumsupBottle();
@@ -8,13 +10,14 @@ public class FunctionalInterfaceDemo {
 }
 
 //   when we write a single method this is called functional interface
-
-interface Bottle{
+@FunctionalInterface
+interface Bottle {
 
     void bottleColour();
 
-    }
-class ThumsupBottle implements Bottle{
+}
+
+class ThumsupBottle implements Bottle {
 
     @Override
     public void bottleColour() {
