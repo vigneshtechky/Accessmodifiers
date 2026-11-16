@@ -14,7 +14,6 @@ public class FunctionalInterfaceDemo {
 interface Bottle {
 
     void bottleColour();
-
 }
 
 class ThumsupBottle implements Bottle {
