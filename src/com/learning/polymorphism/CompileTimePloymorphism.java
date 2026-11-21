@@ -6,7 +6,7 @@ public class CompileTimePloymorphism {
     String name;
     double salary;
 
-    //method overloading
+//    //method overloading
 //    public int method1(int age, double salary) {
 //        return 0;
 //    }
